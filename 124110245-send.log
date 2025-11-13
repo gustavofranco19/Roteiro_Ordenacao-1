@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-12T08:42:56.460-0300</date>
+  <logger>GUSTAVO FRANCO FRANCA</logger>
+  <level>FINE</level>
+  <message>File 124110245-GUSTAVO FRANCO FRANCA.zip was received. It was sent by GUSTAVO FRANCO FRANCA from IP 150.165.42.150 at 12-11-2025 08*42*56</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-12T09:50:29.772-0300</date>
+  <logger>GUSTAVO FRANCO FRANCA</logger>
+  <level>FINE</level>
+  <message>File 124110245-GUSTAVO FRANCO FRANCA.zip was received. It was sent by GUSTAVO FRANCO FRANCA from IP 150.165.42.150 at 12-11-2025 09*50*29</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-12T18:11:02.455-0300</date>
+  <logger>GUSTAVO FRANCO FRANCA</logger>
+  <level>FINE</level>
+  <message>File 124110245-GUSTAVO FRANCO FRANCA.zip was received. It was sent by GUSTAVO FRANCO FRANCA from IP 10.220.0.187 at 12-11-2025 18*11*02</message>
+</record>
+</log>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE log SYSTEM "logger.dtd">
+<log>
+<record>
+  <date>2025-11-13T18:19:52.825-0300</date>
+  <logger>GUSTAVO FRANCO FRANCA</logger>
+  <level>FINE</level>
+  <message>File 124110245-GUSTAVO FRANCO FRANCA.zip was received. It was sent by GUSTAVO FRANCO FRANCA from IP 10.220.0.187 at 13-11-2025 18*19*52</message>
+</record>
